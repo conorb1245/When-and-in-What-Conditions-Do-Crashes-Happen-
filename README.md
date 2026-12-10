@@ -10,9 +10,9 @@ The objective of this analysis is to better understand the environmental and veh
 
 **Tools & Technologies**
 
-Python
-Pandas
-Data Visualization
+Python,
+Pandas,
+Data Visualization,
 JupyterLab
 
 **Methodology**
