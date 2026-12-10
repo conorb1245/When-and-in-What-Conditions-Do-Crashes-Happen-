@@ -11,27 +11,39 @@ The objective of this analysis is to better understand the environmental and veh
 Tools & Technologies
 
 Python
+
 Pandas
+
 Data Visualization
+
+JupyterLab
 
 Methodology
 
 Data cleaning and preprocessing
+
 Exploratory data analysis
+
 Comparative data analysis
+
 Correlation analysis
+
 Data visualization
 
 Dataset
 
 U.S. traffic accident data (2016–2023)
+
 Global traffic accident data (2000–2024)
 
 Areas of Analysis
 
 Relationships between adverse weather conditions and crash frequency
+
 Comparison of U.S. and global traffic accident trends
+
 Relationships between vehicle models and accident severity
+
 Identification of environmental risk factors and accident patterns
 
 Skills Demonstrated
